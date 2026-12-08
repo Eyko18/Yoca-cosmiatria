@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#3d5243" />
+  <title>YOKA · Cosmiatría Clínica &amp; Higienización Facial</title>
+  <meta name="description" content="Gabinete de cosmiatría profesional y tienda de dermocosmética. Higienización facial profunda, protocolos personalizados y activos de grado clínico." />
+
+  <!-- Tipografía editorial (HTML5 + Google Fonts con fallback del sistema) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- JSON-LD: Datos estructurados SEO para clínica cosmiátrica -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "YOKA Cosmiatría Clínica & Higiene Facial",
+    "description": "Servicios de higienización facial profunda y venta de productos cosmiátricos formulados por especialistas.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Av. Libertador 2480, Consultorio 4B"
+    },
+    "openingHours": "Mo-Sa 09:30-19:30"
+  }
+  </script>
+</head>
+<body>
+  <!-- Barra superior informativa -->
+  <div class="top-banner" role="region" aria-label="Promoción actual">
+    <p>
+      <strong>10% OFF</strong> en tu primera rutina domiciliaria con el código <code>YOKA10</code> ·
+      <a href="#diagnostico">Hacé tu diagnóstico gratuito</a>
+    </p>
+  </div>
+
+  <!-- Navegación principal -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="YOKA Cosmiatría Inicio">
+        <!-- SVG vectorial personalizado -->
+        <svg class="brand-mark" width="34" height="34" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <circle cx="18" cy="18" r="16.5" stroke="currentColor" stroke-width="1.2" />
+          <path d="M18 7C14 13 11.5 16.8 11.5 21C11.5 24.6 14.4 27.5 18 27.5C21.6 27.5 24.5 24.6 24.5 21C24.5 16.8 22 13 18 7Z" stroke="currentColor" stroke-width="1.4" />
+          <path d="M18 13V27.5M18 19.5C19.8 18.2 21.3 17.5 23 17.5M18 22.5C16.2 21.2 14.8 20.5 13 20.5" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">YOKA</span>
+          <span class="brand-sub">Cosmiatría &amp; Piel</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Menú principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Higienización</a>
+        <a href="#productos">Productos</a>
+        <a href="#resultados">Resultados</a>
+        <a href="#diagnostico">Diagnóstico</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-outline btn-sm" id="openBookingHeader">
+          Reservar Turno
+        </button>
+        <button type="button" class="cart-trigger" id="openCartBtn" aria-label="Abrir carrito de compras">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+            <path d="M6 7h12l-1 13H7L6 7z" />
+            <path d="M9 7V5a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú móvil" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú móvil -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Higienización Facial</a>
+      <a href="#productos">Productos Cosmiátricos</a>
+      <a href="#resultados">Antes y Después</a>
+      <a href="#diagnostico">Diagnóstico Express</a>
+      <button type="button" class="btn btn-primary" id="openBookingMobile">Reservar Turno en Gabinete</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO / HOME -->
+    <section class="hero" id="inicio">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <span class="eyebrow">Cosmiatría Basada en Evidencia</span>
+          <h1>
+            Ciencia suave para una piel <em>limpia, sana y luminosa</em>
+          </h1>
+          <p class="hero-lead">
+            Unimos higienización facial clínica de precisión con fórmulas cosmiátricas de activos puros para restaurar tu barrera cutánea y mantener resultados reales en casa.
+          </p>
+
+          <div class="hero-cta">
+            <button type="button" class="btn btn-primary" id="heroBookBtn">
+              Agendar Higienización
+            </button>
+            <a href="#productos" class="btn btn-secondary">
+              Ver Activos y Productos
+            </a>
+          </div>
+
+          <dl class="hero-metrics">
+            <div>
+              <dt>+1.400</dt>
+              <dd>Pieles diagnosticadas</dd>
+            </div>
+            <div>
+              <dt>pH 5.5</dt>
+              <dd>Fórmulas respetuosas</dd>
+            </div>
+            <div>
+              <dt>100%</dt>
+              <dd>Protocolos a medida</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-image-frame">
+            <img src="assets/images/hero-clinic.jpg" alt="Gabinete de cosmiatría clínica YOKA con sérums en piedra travertino" />
+            <div class="floating-badge">
+              <span class="badge-dot" aria-hidden="true"></span>
+              <div>
+                <strong>Evaluación Cutánea</strong>
+                <small>Incluida en cada higienización</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. PILARES CLÍNICOS -->
+    <section class="pillars-strip" aria-label="Diferenciales del estudio">
+      <div class="container pillars-grid">
+        <article class="pillar-item">
+          <span class="pillar-num">01</span>
+          <div>
+            <h3>Diagnóstico Previo</h3>
+            <p>Analizamos hidratación, sebo y sensibilidad antes de tocar tu piel.</p>
+          </div>
+        </article>
+        <article class="pillar-item">
+          <span class="pillar-num">02</span>
+          <div>
+            <h3>Extracción Atraumática</h3>
+            <p>Espátula ultrasónica y ablandamiento enzimático sin marcas ni irritación.</p>
+          </div>
+        </article>
+        <article class="pillar-item">
+          <span class="pillar-num">03</span>
+          <div>
+            <h3>Activos Concentrados</h3>
+            <p>Productos sin parabenos ni alcoholes secantes para continuar en casa.</p>
+          </div>
+        </article>
+        <article class="pillar-item">
+          <span class="pillar-num">04</span>
+          <div>
+            <h3>Seguimiento Real</h3>
+            <p>Te llevás tu rutina paso a paso (mañana y noche) adaptada a tu presupuesto.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. SERVICIOS DE HIGIENIZACIÓN FACIAL -->
+    <section class="section services-section" id="servicios">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">En Gabinete</span>
+            <h2>Protocolos de Higienización Facial</h2>
+          </div>
+          <p class="section-desc">
+            Cada sesión combina aparatología no invasiva, asepsia clínica y activos calmantes para renovar la piel sin tiempo de recuperación.
+          </p>
+        </div>
+
+        <div class="services-grid" id="servicesGrid">
+          <!-- Renderizado dinámico por JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. COMPARADOR ANTES / DESPUÉS INTERACTIVO -->
+    <section class="section results-section" id="resultados">
+      <div class="container results-grid">
+        <div class="results-copy reveal">
+          <span class="eyebrow">Evidencia Visual</span>
+          <h2>De poros congestionados a luminosidad equilibrada</h2>
+          <p>
+            Deslizá el comparador para observar el cambio típico inmediatamente después de una sesión de <strong>Hydra-Detox Ultrasónico</strong> combinada con nuestro Sérum Hydra-Plump B5.
+          </p>
+          <ul class="check-list">
+            <li>Disminución visible de filamentos sebáceos y puntos negros</li>
+            <li>Textura uniforme sin descamación ni eritema prolongado</li>
+            <li>Aumento inmediato de hidratación epidérmica y elasticidad</li>
+          </ul>
+          <button type="button" class="btn btn-primary" data-book-service="srv-hydra-detox">
+            Quiero este protocolo
+          </button>
+        </div>
+
+        <div class="comparison-wrapper reveal">
+          <div class="comparison-card" id="comparisonCard">
+            <!-- Capa DESPUÉS (base) -->
+            <div class="comp-layer comp-after">
+              <img src="assets/images/skin-radiance.jpg" alt="Piel luminosa e hidratada después de la higienización facial" />
+              <span class="comp-label comp-label-after">Después · Piel oxigenada &amp; glow</span>
+            </div>
+
+            <!-- Capa ANTES (recortada dinámicamente) -->
+            <div class="comp-layer comp-before" id="compBeforeLayer">
+              <img src="assets/images/skin-radiance.jpg" alt="Piel antes de la sesión con opacidad y textura irregular" class="before-filter" />
+              <div class="before-texture-overlay" aria-hidden="true"></div>
+              <span class="comp-label comp-label-before">Antes · Opacidad y congestión</span>
+            </div>
+
+            <!-- Línea divisoria -->
+            <div class="comp-divider" id="compDivider" aria-hidden="true">
+              <div class="comp-handle">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M8 7l-5 5 5 5M16 7l5 5-5 5" />
+                </svg>
+              </div>
+            </div>
+
+            <input
+              type="range"
+              min="5"
+              max="95"
+              value="50"
+              class="comp-range"
+              id="compRange"
+              aria-label="Comparar piel antes y después de la higienización facial"
+            />
+          </div>
+          <p class="comp-hint">Deslizá horizontalmente para comparar</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. TIENDA DE PRODUCTOS COSMIÁTRICOS -->
+    <section class="section products-section" id="productos">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Uso Domiciliario</span>
+            <h2>Fórmulas Cosmiátricas</h2>
+          </div>
+          <p class="section-desc">
+            La higienización en gabinete representa el 30% del resultado; el otro 70% se construye todos los días con los activos correctos.
+          </p>
+        </div>
+
+        <!-- Controles de filtrado y búsqueda -->
+        <div class="catalog-controls reveal">
+          <div class="filter-pills" role="tablist" aria-label="Filtrar por categoría">
+            <button type="button" class="pill active" data-category="all">Todos</button>
+            <button type="button" class="pill" data-category="limpieza">Limpieza</button>
+            <button type="button" class="pill" data-category="serums">Sérums</button>
+            <button type="button" class="pill" data-category="hidratacion">Hidratación</button>
+            <button type="button" class="pill" data-category="proteccion">Protección Solar</button>
+          </div>
+
+          <div class="catalog-secondary-filters">
+            <select id="skinFilter" class="select-input" aria-label="Filtrar por tipo de piel">
+              <option value="all">Cualquier biotipo</option>
+              <option value="mixta">Piel Mixta</option>
+              <option value="grasa">Piel Grasa / Acneica</option>
+              <option value="seca">Piel Seca / Deshidratada</option>
+              <option value="sensible">Piel Sensible / Rosácea</option>
+            </select>
+
+            <div class="search-box">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="7" />
+                <path d="M20 20l-3.5-3.5" />
+              </svg>
+              <input type="search" id="productSearch" placeholder="Buscar activo (ej. Hialurónico, Mandélico)..." aria-label="Buscar producto o activo" />
+            </div>
+          </div>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+          <!-- Renderizado dinámico por JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. DIAGNÓSTICO EXPRESS INTERACTIVO (SKIN QUIZ) -->
+    <section class="section quiz-section" id="diagnostico">
+      <div class="container">
+        <div class="quiz-box reveal">
+          <div class="quiz-intro">
+            <span class="eyebrow">Asesoría Interactiva</span>
+            <h2>Diagnóstico Express de Tu Piel</h2>
+            <p>Respondé 3 preguntas simples y te sugerimos tu protocolo de higienización ideal junto con tu rutina diaria de 3 pasos.</p>
+            <div class="quiz-progress-bar" aria-hidden="true">
+              <div class="quiz-progress-fill" id="quizProgress"></div>
+            </div>
+          </div>
+
+          <div class="quiz-stage" id="quizStage">
+            <!-- Renderizado dinámico por JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. TESTIMONIOS Y PREGUNTAS FRECUENTES -->
+    <section class="section trust-section">
+      <div class="container trust-grid">
+        <div class="testimonials-col reveal">
+          <span class="eyebrow">Experiencias Reales</span>
+          <h2>Lo que dicen nuestras pacientes</h2>
+          <div class="testimonials-list" id="testimonialsList">
+            <!-- Renderizado dinámico por JS -->
+          </div>
+        </div>
+
+        <div class="faq-col reveal">
+          <span class="eyebrow">Dudas Comunes</span>
+          <h2>Preguntas frecuentes</h2>
+          <div class="faq-accordion" id="faqAccordion">
+            <details open>
+              <summary>¿Cada cuánto tiempo conviene hacerse una higienización facial?</summary>
+              <p>En pieles mixtas o grasas recomendamos cada 30 a 45 días para acompañar el ciclo de renovación celular. En pieles secas o sensibles, cada 45 a 60 días es ideal.</p>
+            </details>
+            <details>
+              <summary>¿La extracción de puntos negros deja marcas rojas?</summary>
+              <p>Trabajamos con ablandamiento enzimático previo y espátula ultrasónica, por lo que la extracción manual es mínima y atraumática. Al finalizar aplicamos alta frecuencia y máscara descongestiva.</p>
+            </details>
+            <details>
+              <summary>¿Puedo comprar los productos sin haber ido al gabinete?</summary>
+              <p>Sí. Todos los productos incluyen guía de aplicación por orden (mañana/noche). Además podés usar nuestro Diagnóstico Express o consultarnos por WhatsApp antes de comprar.</p>
+            </details>
+            <details>
+              <summary>¿Puedo usar maquillaje después de la sesión?</summary>
+              <p>Lo ideal es dejar respirar la piel al menos 12 a 24 horas posteriores para aprovechar la penetración de activos y mantener los poros limpios. Solo salís con fotoprotector aplicado.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="brand footer-brand">
+          <span class="brand-name">YOKA</span>
+          <span class="brand-sub">Cosmiatría Clínica &amp; Higiene Facial</span>
+        </div>
+        <p class="footer-about">
+          Cuidado cutáneo honesto, protocolizado y libre de agresiones innecesarias. Tu piel, en manos profesionales.
+        </p>
+      </div>
+
+      <div>
+        <h4>Gabinete</h4>
+        <ul class="footer-links">
+          <li>Av. Libertador 2480, Consultorio 4B</li>
+          <li>Lun a Sáb · 09:30 a 19:30 hs</li>
+          <li>hola@yokacosmiatria.com</li>
+          <li>WhatsApp: +54 9 11 5555-0192</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Secciones</h4>
+        <ul class="footer-links">
+          <li><a href="#servicios">Higienización Facial</a></li>
+          <li><a href="#productos">Tienda Cosmiátrica</a></li>
+          <li><a href="#diagnostico">Diagnóstico Express</a></li>
+          <li><a href="#resultados">Resultados Reales</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Guía de Cuidado Mensual</h4>
+        <p class="footer-small">Recibí tips de activos y cupón de bienvenida.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="tu@email.com" required aria-label="Tu correo electrónico" />
+          <button type="submit" class="btn btn-primary btn-sm">Unirme</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 YOKA Cosmiatría &amp; Estética Facial. Todos los derechos reservados.</p>
+      <a href="#top">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <!-- DRAWER CARRITO DE COMPRAS -->
+  <div class="drawer-backdrop" id="cartBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Carrito de compras" aria-hidden="true">
+    <div class="drawer-header">
+      <h3>Tu Rutina &amp; Carrito</h3>
+      <button type="button" class="icon-close" id="closeCartBtn" aria-label="Cerrar carrito">&times;</button>
+    </div>
+
+    <div class="drawer-body" id="cartItemsContainer">
+      <!-- Items dinámicos -->
+    </div>
+
+    <div class="drawer-footer">
+      <div class="promo-row">
+        <input type="text" id="promoInput" placeholder="Código (ej. YOKA10)" aria-label="Código promocional" />
+        <button type="button" class="btn btn-outline btn-sm" id="applyPromoBtn">Aplicar</button>
+      </div>
+      <div class="cart-totals">
+        <div class="total-line">
+          <span>Subtotal</span>
+          <span id="cartSubtotal">$0</span>
+        </div>
+        <div class="total-line discount-line" id="discountRow" hidden>
+          <span>Descuento (<span id="discountCodeLabel"></span>)</span>
+          <span id="cartDiscount">-$0</span>
+        </div>
+        <div class="total-line grand-total">
+          <span>Total estimado</span>
+          <span id="cartTotal">$0</span>
+        </div>
+      </div>
+      <button type="button" class="btn btn-primary btn-full" id="checkoutBtn">
+        Finalizar Pedido por WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <!-- MODAL RESERVA DE TURNO -->
+  <div class="modal-backdrop" id="bookingModal" hidden role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <span class="eyebrow">Reserva Online</span>
+          <h3 id="bookingModalTitle">Agendá tu Higienización Facial</h3>
+        </div>
+        <button type="button" class="icon-close" id="closeBookingBtn" aria-label="Cerrar reserva">&times;</button>
+      </div>
+
+      <form id="bookingForm" class="booking-form">
+        <div class="form-group">
+          <label for="bookingService">Protocolo seleccionado</label>
+          <select id="bookingService" required></select>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="bookingDate">Fecha preferida</label>
+            <input type="date" id="bookingDate" required />
+          </div>
+          <div class="form-group">
+            <label for="bookingTime">Franja horaria</label>
+            <select id="bookingTime" required>
+              <option value="09:30">09:30 hs</option>
+              <option value="11:00">11:00 hs</option>
+              <option value="14:00">14:00 hs</option>
+              <option value="16:00">16:00 hs</option>
+              <option value="18:00">18:00 hs</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="bookingName">Nombre completo</label>
+            <input type="text" id="bookingName" placeholder="Ej. Sofía Gómez" required />
+          </div>
+          <div class="form-group">
+            <label for="bookingPhone">WhatsApp de contacto</label>
+            <input type="tel" id="bookingPhone" placeholder="+54 9 11 ..." required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="bookingNotes">¿Usás retinoides, ácidos o tenés alguna sensibilidad?</label>
+          <textarea id="bookingNotes" rows="2" placeholder="Opcional: contanos brevemente para preparar tu gabinete"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">Confirmar Solicitud de Turno</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL DETALLE DE PRODUCTO -->
+  <div class="modal-backdrop" id="productModal" hidden role="dialog" aria-modal="true" aria-labelledby="productModalTitle">
+    <div class="modal-card modal-product-card">
+      <button type="button" class="icon-close floating-close" id="closeProductModalBtn" aria-label="Cerrar detalle">&times;</button>
+      <div id="productModalContent"></div>
+    </div>
+  </div>
+
+  <!-- BARRA INFERIOR FIJA PARA CELULAR -->
+  <nav class="mobile-sticky-bar" aria-label="Accesos rápidos móviles">
+    <a href="#servicios" class="mobile-bar-link">Higiene</a>
+    <a href="#productos" class="mobile-bar-link">Productos</a>
+    <button type="button" class="btn btn-primary btn-sm" id="mobileBottomBookBtn">Reservar Turno</button>
+  </nav>
+
+  <!-- TOAST DE NOTIFICACIONES -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

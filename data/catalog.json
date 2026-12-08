@@ -1,0 +1,10 @@
+{
+  "studio": "YOKA Cosmiatría Clínica & Higiene Facial",
+  "version": "1.0.0",
+  "currency": "ARS",
+  "promoCodes": {
+    "YOKA10": { "discountPercent": 10, "description": "10% de descuento en tu primera compra de rutina domiciliaria" },
+    "GLOW15": { "discountPercent": 15, "description": "15% off combinando 3 o más productos" }
+  },
+  "skinTypes": ["seca", "mixta", "grasa", "sensible"]
+}
